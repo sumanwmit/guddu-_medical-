@@ -1,0 +1,302 @@
+[
+  {
+    "id": "MED001",
+    "name": "Paracetamol 650mg (Dolo 650)",
+    "brand": "Micro Labs",
+    "category": "OTC Medicines",
+    "mrp": 30.50,
+    "quantity": 150,
+    "expiry": "2027-08-30",
+    "status": "Available"
+  },
+  {
+    "id": "MED002",
+    "name": "Azithromycin 500mg (Azee 500)",
+    "brand": "Cipla",
+    "category": "Prescription Medicines",
+    "mrp": 118.00,
+    "quantity": 45,
+    "expiry": "2027-05-15",
+    "status": "Available"
+  },
+  {
+    "id": "MED003",
+    "name": "Amoxycillin & Potassium Clavulanate (Moxikind-CV 625)",
+    "brand": "Mankind Pharma",
+    "category": "Prescription Medicines",
+    "mrp": 204.00,
+    "quantity": 30,
+    "expiry": "2026-12-20",
+    "status": "Available"
+  },
+  {
+    "id": "MED004",
+    "name": "Pantoprazole 40mg (Pan 40)",
+    "brand": "Alkem Laboratories",
+    "category": "OTC Medicines",
+    "mrp": 155.00,
+    "quantity": 80,
+    "expiry": "2027-03-10",
+    "status": "Available"
+  },
+  {
+    "id": "MED005",
+    "name": "Metformin 500mg (Glycomet 500)",
+    "brand": "USV Ltd",
+    "category": "Prescription Medicines",
+    "mrp": 42.00,
+    "quantity": 120,
+    "expiry": "2027-10-01",
+    "status": "Available"
+  },
+  {
+    "id": "MED006",
+    "name": "Amlodipine 5mg (Amlokind 5)",
+    "brand": "Mankind Pharma",
+    "category": "Prescription Medicines",
+    "mrp": 28.00,
+    "quantity": 90,
+    "expiry": "2027-06-30",
+    "status": "Available"
+  },
+  {
+    "id": "MED007",
+    "name": "Digital Blood Pressure Monitor (Omron HEM-7120)",
+    "brand": "Omron Healthcare",
+    "category": "Health Devices",
+    "mrp": 2490.00,
+    "quantity": 8,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED008",
+    "name": "Accu-Chek Active Blood Glucose Monitor with 10 Strips",
+    "brand": "Roche Diabetes Care",
+    "category": "Health Devices",
+    "mrp": 1599.00,
+    "quantity": 5,
+    "expiry": "N/A",
+    "status": "Limited Stock"
+  },
+  {
+    "id": "MED009",
+    "name": "Thermometer Digital Flexible Tip",
+    "brand": "Dr. Trust",
+    "category": "Health Devices",
+    "mrp": 299.00,
+    "quantity": 25,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED010",
+    "name": "Pulse Oximeter Fingertip OLED",
+    "brand": "BPL Medical",
+    "category": "Health Devices",
+    "mrp": 1250.00,
+    "quantity": 12,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED011",
+    "name": "Cetirizine 10mg (Cetzine)",
+    "brand": "Dr. Reddy's",
+    "category": "OTC Medicines",
+    "mrp": 22.00,
+    "quantity": 200,
+    "expiry": "2028-01-15",
+    "status": "Available"
+  },
+  {
+    "id": "MED012",
+    "name": "Combiflam Tablet (Ibuprofen + Paracetamol)",
+    "brand": "Sanofi India",
+    "category": "OTC Medicines",
+    "mrp": 45.00,
+    "quantity": 110,
+    "expiry": "2027-11-20",
+    "status": "Available"
+  },
+  {
+    "id": "MED013",
+    "name": "Montelukast & Levocetirizine (Monticope)",
+    "brand": "Mankind Pharma",
+    "category": "Prescription Medicines",
+    "mrp": 135.00,
+    "quantity": 3,
+    "expiry": "2026-11-30",
+    "status": "Limited Stock"
+  },
+  {
+    "id": "MED014",
+    "name": "Pampers Baby Dry Diapers (Medium - 42 Count)",
+    "brand": "Procter & Gamble",
+    "category": "Baby Care",
+    "mrp": 699.00,
+    "quantity": 18,
+    "expiry": "2028-05-01",
+    "status": "Available"
+  },
+  {
+    "id": "MED015",
+    "name": "Lactogen 1 Infant Formula (400g)",
+    "brand": "Nestlé",
+    "category": "Baby Care",
+    "mrp": 475.00,
+    "quantity": 14,
+    "expiry": "2026-09-15",
+    "status": "Available"
+  },
+  {
+    "id": "MED016",
+    "name": "Himalaya Baby Lotion & Powder Combo",
+    "brand": "Himalaya Wellness",
+    "category": "Baby Care",
+    "mrp": 320.00,
+    "quantity": 22,
+    "expiry": "2027-12-01",
+    "status": "Available"
+  },
+  {
+    "id": "MED017",
+    "name": "Sterile Cotton Roll 500g",
+    "brand": "Dettol Healthcare",
+    "category": "Surgical Supplies",
+    "mrp": 180.00,
+    "quantity": 35,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED018",
+    "name": "Crepe Bandage 10cm x 4m",
+    "brand": "Hanson Medical",
+    "category": "Surgical Supplies",
+    "mrp": 120.00,
+    "quantity": 40,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED019",
+    "name": "Betadine Antiseptic Ointment 20g",
+    "brand": "Win-Medicare",
+    "category": "OTC Medicines",
+    "mrp": 115.00,
+    "quantity": 50,
+    "expiry": "2027-07-22",
+    "status": "Available"
+  },
+  {
+    "id": "MED020",
+    "name": "Revital H Daily Multivitamin Capsules (30 Capsules)",
+    "brand": "Sun Pharma",
+    "category": "Supplements",
+    "mrp": 330.00,
+    "quantity": 28,
+    "expiry": "2027-04-18",
+    "status": "Available"
+  },
+  {
+    "id": "MED021",
+    "name": "Becosules Z Multivitamin Capsules",
+    "brand": "Pfizer",
+    "category": "Supplements",
+    "mrp": 52.00,
+    "quantity": 100,
+    "expiry": "2027-09-01",
+    "status": "Available"
+  },
+  {
+    "id": "MED022",
+    "name": "ProteinX Chocolate Powder (400g)",
+    "brand": "Danone Nutricia",
+    "category": "Supplements",
+    "mrp": 675.00,
+    "quantity": 16,
+    "expiry": "2026-10-30",
+    "status": "Available"
+  },
+  {
+    "id": "MED023",
+    "name": "Pediasure Health Drink Powder Vanilla (400g)",
+    "brand": "Abbott",
+    "category": "Supplements",
+    "mrp": 620.00,
+    "quantity": 0,
+    "expiry": "2026-08-10",
+    "status": "Out of Stock"
+  },
+  {
+    "id": "MED024",
+    "name": "Volini Pain Relief Spray 100g",
+    "brand": "Sun Pharma",
+    "category": "OTC Medicines",
+    "mrp": 260.00,
+    "quantity": 25,
+    "expiry": "2027-11-15",
+    "status": "Available"
+  },
+  {
+    "id": "MED025",
+    "name": "Electral ORS Powder Sachet 21.8g",
+    "brand": "FDC Ltd",
+    "category": "OTC Medicines",
+    "mrp": 22.50,
+    "quantity": 300,
+    "expiry": "2028-02-28",
+    "status": "Available"
+  },
+  {
+    "id": "MED026",
+    "name": "Vicks Vaporub 50g Jar",
+    "brand": "Procter & Gamble",
+    "category": "OTC Medicines",
+    "mrp": 165.00,
+    "quantity": 40,
+    "expiry": "2028-04-10",
+    "status": "Available"
+  },
+  {
+    "id": "MED027",
+    "name": "N95 Medical Mask (Pack of 5)",
+    "brand": "3M Care",
+    "category": "Surgical Supplies",
+    "mrp": 250.00,
+    "quantity": 60,
+    "expiry": "N/A",
+    "status": "Available"
+  },
+  {
+    "id": "MED028",
+    "name": "Telmisartan 40mg (Telma 40)",
+    "brand": "Glenmark",
+    "category": "Prescription Medicines",
+    "mrp": 110.00,
+    "quantity": 70,
+    "expiry": "2027-05-30",
+    "status": "Available"
+  },
+  {
+    "id": "MED029",
+    "name": "Atorvastatin 10mg (Atorva 10)",
+    "brand": "Zydus Cadila",
+    "category": "Prescription Medicines",
+    "mrp": 98.00,
+    "quantity": 55,
+    "expiry": "2027-08-15",
+    "status": "Available"
+  },
+  {
+    "id": "MED030",
+    "name": "Infant Calpol Drops 100mg/ml (15ml)",
+    "brand": "GSK India",
+    "category": "Baby Care",
+    "mrp": 38.00,
+    "quantity": 35,
+    "expiry": "2027-03-20",
+    "status": "Available"
+  }
+]
