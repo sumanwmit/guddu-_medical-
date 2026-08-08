@@ -248,7 +248,7 @@ export default function Footer() {
 
         {/* Bottom Bar Footer */}
         <div className="border-t border-slate-700/80 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} Guddu Medical Hall. All rights reserved. Developed by WMIT.</p>
+          <p>© {new Date().getFullYear()} Guddu Medical Hall. All rights reserved. <a href="#" className="wmit-popup-trigger hover:text-white underline transition-colors" target="_blank" rel="noopener noreferrer">Developed by WMIT</a></p>
 
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-1 bg-[#0A8F6A] text-white rounded-md text-[10px] font-bold">VERIFIED PHARMACY</span>
